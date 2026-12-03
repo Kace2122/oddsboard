@@ -1,0 +1,32 @@
+[
+  {
+    "pda": "9enuMfi7VUAetRGZF8E9pxDhis89UoHSJiS3NyEaDGA5",
+    "name": "Will SOL close above $75 on Dec 9, 2026?",
+    "marketId": 218871064036835
+  },
+  {
+    "pda": "EtDdcRc4pHUFdSF8t15QfVxruaVU8RHd5FSpHQddiLBa",
+    "name": "Will BTC top $100,000 by Dec 31, 2026?",
+    "marketId": 25834318331758
+  },
+  {
+    "pda": "B4sPyvohUEqn9QNSE4uG54SdwvxTWS4iD3QKUsjuJbDp",
+    "name": "Will a prediction-market app win the Solana Perps hackathon?",
+    "marketId": 269837291485882
+  },
+  {
+    "pda": "3b8sjy128QNzgs8pzbyg5xZqpQZYbbGjnHJ12ajd2xhJ",
+    "name": "Will ETH close above $3,500 on Dec 9, 2026?",
+    "marketId": 57747667603397
+  },
+  {
+    "pda": "BARRii9AdgoasGNZv3hd2Hk66UG4kqUF8h2hvg8G1CH9",
+    "name": "Will SOL set a new all-time high in 2026?",
+    "marketId": 193710807874927
+  },
+  {
+    "pda": "C2zCV4SPbCw5bFetXAu7ZW3rPT2JYezrZR9crRBWknjo",
+    "name": "Demo: will this 2-hour market resolve YES?",
+    "marketId": 143613452908003
+  }
+]
