@@ -3,6 +3,10 @@
 **Solana Perps & Prediction Markets hackathon entry (light entry, devnet).**
 Solo build, Dec 3–8 2026. Submissions close Tue 8 Dec 16:00 ET (Wed 9 Dec 04:00 WIB).
 
+- **Live demo:** https://kace2122.github.io/oddsboard/
+- **Demo video (2m24s):** https://kace2122.github.io/oddsboard/oddsboard-demo.mp4
+- **Repo:** https://github.com/Kace2122/oddsboard
+
 ## What it is
 
 Prediction markets on Solana today need a wallet extension, devnet setup and
@@ -101,9 +105,17 @@ node seed.cjs    # 6 featured markets -> app/src/lib/seedMarkets.ts
       builder has 0.0039). A full 5-min create→buy→resolve→claim cycle
       script also exists (`verify-cycle.cjs`) but needs ~0.02 SOL the
       builder no longer has — run it after a fresh SOL top-up (see below)
-- [ ] Deployed URL + demo video (not done)
-- [ ] Repo pushed to GitHub under Kace2122 (not done — needs confirmation)
-- [ ] Submitted on hackathons.solana.com (not done — needs confirmation)
+- [x] Deployed to GitHub Pages: https://kace2122.github.io/oddsboard/
+      (HTTP 200 verified, JS + CSS assets load; app mounts and renders
+      live markets in a headless browser against the deployed URL)
+- [x] Demo video recorded (2m24s, 1280x800): live board with 6 seeded
+      markets + real devnet markets, SOL market opened, trade panel with
+      exact pm-AMM quote (~9.25 YES for 5 mUSDC, 54.0¢ avg, 2% fee) —
+      https://kace2122.github.io/oddsboard/oddsboard-demo.mp4
+- [x] Repo pushed public to GitHub: https://github.com/Kace2122/oddsboard
+      (main + gh-pages branches; devnet wallet key never committed)
+- [ ] Submitted on hackathons.solana.com (needs a signed-in browser
+      session — submission packet prepared, see SUBMISSION.md)
 
 ## Environment quirks (verified, not app bugs)
 
